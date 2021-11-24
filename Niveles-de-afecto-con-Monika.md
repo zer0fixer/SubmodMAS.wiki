@@ -1,7 +1,3 @@
-# ¡Bienvenido a la wiki de SubmodMAS!
-
-### #Niveles de afecto con Monika
-
 `-LOVE` (1000 y más)
 
 Monika se siente completamente cómoda con el jugador.
