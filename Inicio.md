@@ -1,4 +1,4 @@
-## ¡Bienvenido a la wiki de SubmodMAS!
+# ¡Bienvenido a la wiki de SubmodMAS!
 
 ### #Niveles de afecto con Monika
 
